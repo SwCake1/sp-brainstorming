@@ -35,11 +35,10 @@ Start by understanding the current project context, then ask questions one at a 
 ## After the Design
 
 **Documentation:**
-- Write the validated design to `_md/plans/YYYY-MM-DD-<topic>-design.md`
+- Write the validated design to `_md/designs/YYYY-MM-DD-<topic>-design.md`
 
 **Implementation (if continuing):**
-- Ask: "Ready to write plan with sp-writing-plans skill?"
-- Use sp-writing-plans to create detailed implementation plan
+- Ask: "Ready to write plan based on design?"
 
 ## Key Principles
 
