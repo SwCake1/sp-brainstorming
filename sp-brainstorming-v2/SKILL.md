@@ -1,6 +1,7 @@
 ---
 name: sp-brainstorming-v2
-description: "You MUST use this before any creative work - creating features, building components, adding functionality, or modifying behavior. Explores user intent, requirements and design before implementation."
+description: "Explores user intent, requirements, and design before implementation. Use for brainstorming features, components, new functionality, or behavior changes."
+disable-model-invocation: true
 ---
 
 # Brainstorming Ideas Into Designs

@@ -28,7 +28,12 @@ _md/plans/YYYY-MM-DD-<topic>-design.md
 
 ## 🚀 Usage
 
-Start a chat with a natural language request: "I want to add a settings page to my app".
+Automatic invocation is disabled. Start the skill explicitly:
+
+- **Codex:** `$sp-brainstorming-v2 I want to add a settings page to my app`
+- **Claude Code:** `/sp-brainstorming-v2 I want to add a settings page to my app`
+
+Regular feature or implementation requests do not activate the skill automatically.
 
 ## ✅ Best For
 
